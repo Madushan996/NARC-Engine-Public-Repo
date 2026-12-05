@@ -37,12 +37,12 @@ score positively against engines that contains NNUEs trained on ten time more da
 
 ## Versions
 
-1. The version 4.1 (NARC NEXT version) :-   Has a rating of 3323 according to the  CCRL 40/15 list. 
-2. The version 5.1 (NARC Genesys version ):-  Has a provisional rating of 3402 and it is stil being tested by CCRL
-3. The version 5.5 (NARC Genesys without bugs) :- This is the bug fixed version of 5.1, it has the same strength as 5.1 in STC but 
-4. about 100 points stronger in very long time controls (Specially in slow blitz and Rapid). This is due to the fact that earlier 5.1 
-5. version judges the completely drawn endgames incorrectly and blunders the game away. 
-6. The version 6.1 (NARC Singularity 6.1):-  This is the current strongest version, Not yet tested. 
+The version 4.1 (NARC NEXT version) has a rating of 3323 according to the  CCRL 40/15 list. 
+The version 5.1 (NARC Genesys version ) has a provisional rating of 3402 and it is stil being tested by CCRL
+The version 5.5 (NARC Genesys without bugs) is the bug fixed version of 5.1, it has the same strength as 5.1 in STC but 
+about 100 points stronger in very long time controls (Specially in slow blitz and Rapid). This is due to the fact that earlier 5.1 
+version judges the completely drawn endgames incorrectly and blunders the game away.  The version 6.1 (NARC Singularity 6.1)
+is the current strongest version, Not yet tested. 
 
 
 ## Engine originality and dataset (Version 6.1) 
