@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="NARC Engine logo" width="180">
+<img src="assets/logo.png" alt="NARC Engine logo" width="480">
 
 # NARC Engine 
 
