@@ -174,10 +174,13 @@ NARC Series of Engines are free software under the GNU General Public License v3
 
 ## Credits
 
-- Engine design,implementation, Testing and neural network design: **Madushan Dissanayake**.
-  Coding help :- CLaude 
+- Stockfish ([official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish), GPL-3.0): the
+  transposition-table replacement scheme (three 10-byte entries per 32-byte bucket, generation ageing) and the
+  static exchange evaluation (`see_ge`) follow Stockfish's design; they are re-implemented in my own code.
+
 - Piece-square table values: the public **PeSTO** tables by **Ronald Friederich**
   (RofChade).
+  
 - Data credit: the Lichess fishnet-evals licence (CC0) 
 
 
