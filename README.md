@@ -78,15 +78,10 @@ The version 4.1 has a rating of 3323 according to the  CCRL 40/15 list.
 
 These describe the engineering and methodology in depth — without source code.
 
-## Play it online
-
-NARC also runs as a bot on Lichess (when online): **https://lichess.org/@/NARC_ENGINE**
 
 ## License
 
-Freeware, **closed source** — free to download, use, and play against, and to
-use for rating lists and tournaments. Reverse engineering, modification, and
-redistribution of modified versions are not permitted. See [LICENSE](LICENSE).
+NARC Series of Engines are free software under the GNU General Public License v3 or later. See See [LICENSE](LICENSE).
 
 ## Credits
 
