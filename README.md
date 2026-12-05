@@ -2,20 +2,18 @@
 
 <img src="assets/logo.png" alt="NARC Engine logo" width="1613" height="978">
 
-# NARC Engine 
+# NARC Chess Engine 
 
-Please note that this is the old NARC engine repo and new releases with source code will be published in the new repo :- 
-https://github.com/Madushan996/NARC
 
 
 
 
 ### ♞ *Not All Real Computations* ♞
 
-**A grandmaster-strength UCI chess engine — written from scratch, with a neural
-network trained entirely on its own self-play.**
+**An original chess engine ,  written from scratch, with a  neural
+network trained from Zero knowledge using a carefully curated small high quality dataset.**
 
-![Version: 2.5](https://img.shields.io/badge/version-4.1-blue.svg)
+![Version: 6.1](https://img.shields.io/badge/version-6.1-blue.svg)
 ![CCRL Rating : 3323](https://img.shields.io/badge/CCRL%20perf%20rating-3323-gold.svg)
 ![Protocol: UCI](https://img.shields.io/badge/protocol-UCI-success.svg)
 ![Platform: Windows](https://img.shields.io/badge/platform-Windows%20x64-0078D6.svg)
@@ -29,29 +27,38 @@ network trained entirely on its own self-play.**
 
 ## About
 
-NARC is an original UCI chess engine built entirely from scratch. It pairs a
-classical alpha-beta search (magic bitboards, the full modern pruning suite, and
-Lazy SMP multithreading) with an **NNUE neural-network evaluation that was
-trained from zero on the engine's own games** — no human game data, no borrowed
-code, and no borrowed network.
+NARC is an original UCI chess engine built entirely from scratch. Aim of this project is to use AI powered 
+R & D process to find the limits of chess engine development. AI was a helpful tool that helped the engine to
+cross  3300,  but since then, the strength came as a result of my own experimentations. 
+No borrowed code, and no borrowed network. The trainer and the Neural network architecture 
+also my own. NARC engine also prioratize the data efficiency, and the lastest version managed to 
+score positively against engines that contains NNUEs trained on ten time more data. 
 
 
-## Strength
+## Versions
 
-The version 4.1 has a rating of 3323 according to the  CCRL 40/15 list. 
+The version 4.1 (NARC NEXT version) :-   Has a rating of 3323 according to the  CCRL 40/15 list. 
+The version 5.1 (NARC Genesys version ):-  Has a provisional rating of 3402 and it is stil being tested by CCRL
+The version 5.5 (NARC Genesys without bugs) :- This is the bug fixed version of 5.1, it has the same strength as 5.1 in STC but 
+about 100 points stronger in very long time controls (Specially in slow blitz and Rapid). This is due to the fact that earlier 5.1 
+version judges the completely drawn endgames incorrectly and blunders the game away. 
+The version 6.1 (NARC Singularity 6.1):-  This is the current strongest version, Not yet tested. 
 
-## Highlights
 
-- **Self-trained NNUE evaluation** — a neural network bootstrapped from a
-  hand-crafted eval, then improved by generational self-play, where each network
-  learns from the previous one's search.
-- **Magic-bitboard move generation** — perft-verified exact, ~25M nodes/sec.
-- **Modern alpha-beta search** — PVS, iterative deepening, aspiration windows,
-  null-move/late-move/futility/SEE pruning, late move reductions, singular
-  extensions, ProbCut, and a full history stack.
-- **Lazy SMP multithreading** — scales across CPU cores (set the `Threads`
-  option to your core count).
-- **Single self-contained executable** — the network is embedded; no extra files.
+## Engine originality and dataset (Version 6.1) 
+
+- **Code** :- Original engine created from sratch with the help of AI assistance. 
+- **NNUE** :- Trained from sratch starting from random weights (zero knowledge), using my own trainer and a NNUE architecture that I came up with. 
+  **Dataset** :- Custom 1.2B dataset. 
+   It contains 
+    1. Engines own Selfplay games ( HCE version upto NARC Genesys)  
+    2. Positions from Engine games, which were relabelled by previous versions of NARC engine
+    3. Positions labelled by CeylonDemon engine and its development versions.
+    4. LIchess game positions (Human games), they were relabelled by NARC Engine.
+    5. Lichess game positions (Human games) which were annotated by stockfish. 
+    (This portion of the dataset was only rescaled by NARC engine, leaving stockfish annotations as it is  ) 
+
+
 
 ## Download & use
 
@@ -65,18 +72,25 @@ The version 4.1 has a rating of 3323 according to the  CCRL 40/15 list.
 | Option        | Default   | Meaning                                   |
 |---------------|-----------|-------------------------------------------|
 | Threads       | 1         | Search threads — set to your core count   |
-| Hash          | 128       | Transposition table size (MB)             |
-| Move Overhead | 30        | ms reserved per move for GUI/network lag  |
-| Use NNUE      | true      | Neural-net evaluation (false = classical) |
+| Hash          | 256       | Transposition table size (MB)             |
 
-## Documentation
 
-| Document | Contents |
-|----------|----------|
-| [**TECHNICAL_REPORT.pdf**](TECHNICAL_REPORT.pdf) | Full technical report: architecture, training methodology, empirical results, and what distinguishes the engine |
-| [**HOW_IT_WORKS.pdf**](HOW_IT_WORKS.pdf) | A conceptual tour of how the engine works, for any reader |
+## NNUE Architecture
 
-These describe the engineering and methodology in depth — without source code.
+I tested over 20 different NNUE architectures since the start of this project.
+I came up with the following architecture incrementally as a result of patching 
+the weaknesses of each version of the engine.
+
+One of the main objectives of this project is to find the most efficient 
+NNUE architecture for a limited dataset and the following is the best one so
+far (which works with dataset composition created for this project). 
+
+The effectiveness of the architecture directly linked to the dataset composition
+so, it is unsure about the effectiveness of this architecture on other dataset 
+compositions. 
+
+|
+<img src="assets/Sentinel_arch.png" alt="NARC Engine logo" width="854" height="775">
 
 
 ## License
@@ -85,6 +99,7 @@ NARC Series of Engines are free software under the GNU General Public License v3
 
 ## Credits
 
-- Engine design, implementation, and neural network: **Developed by Madushan Dissanayake with AI assistance**.
+- Engine design,implementation, Testing and neural network design: **Madushan Dissanayake**.
+  Coding help :- CLaude 
 - Piece-square table values: the public **PeSTO** tables by **Ronald Friederich**
   (RofChade).
