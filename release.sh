@@ -26,8 +26,7 @@ for target in avx512 bmi2 avx2 sse42 generic; do
   cp assets/narc-singularity-arena.bmp "$DIR/$NAME-$target.bmp"   # Arena shows <exe name>.bmp as the engine logo
 done
 cp assets/narc-singularity-banner.png assets/narc-singularity-icon.png assets/narc-singularity.ico assets/narc-singularity-emblem.png "$DIR/logo/"
-sed "s/@VERSION@/$VERSION${TAG:+-$TAG}/g; s/@BENCH@/$ref/g" assets/README-release.txt > "$DIR/README.txt"
-cp ReadMe.txt "$DIR/About.txt"
+
 (cd release && powershell -NoProfile -Command "Compress-Archive -Path '$NAME/*' -DestinationPath '$NAME-windows.zip' -Force")
 (cd release && sha256sum "$NAME-windows.zip" "$NAME"/*.exe > "$NAME.sha256")
 ls -la "$DIR" "release/$NAME-windows.zip"
