@@ -14,7 +14,7 @@
 network trained from Zero knowledge using a carefully curated small high quality dataset.**
 
 ![Version: 6.1](https://img.shields.io/badge/version-6.1-blue.svg)
-![approx strength: 3600+](https://img.shields.io/badge/CCRL%20perf%20rating-3600-gold.svg)
+![approx strength: 3600+](https://img.shields.io/badge/CCRL%Blitz%approx-3600+-gold.svg)
 ![Protocol: UCI](https://img.shields.io/badge/protocol-UCI-success.svg)
 ![Platform: Windows](https://img.shields.io/badge/platform-Windows%20x64-0078D6.svg)
 
