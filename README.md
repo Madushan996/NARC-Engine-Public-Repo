@@ -49,7 +49,7 @@ is the current strongest version, Not yet tested.
 
 - **Code** :- Original engine created from sratch with the help of AI assistance. 
 - **NNUE** :- Trained from sratch starting from random weights (zero knowledge), using my own trainer and a NNUE architecture that I came up with. 
-  **Dataset** :- Custom 1.2B dataset. 
+- **Dataset** :- Custom 1.2B dataset. 
    It contains 
     1. Engines own Selfplay games ( HCE version upto NARC Genesys)  
     2. Positions from Engine games, which were relabelled by previous versions of NARC engine
