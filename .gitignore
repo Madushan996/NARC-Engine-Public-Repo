@@ -1,5 +1,1 @@
-build/
-*.exe
-/narc-genesys
-release/
-__pycache__/
+releases/
