@@ -10,8 +10,8 @@
 
 ### ♞ *Not All Real Computations* ♞
 
-**An original chess engine ,  written from scratch, with a  neural
-network trained from Zero knowledge using a carefully curated small high quality dataset.**
+**An original chess engine, written from scratch, with a neural network trained starting from random initialisation using a carefully curated, 
+small, high-quality dataset**
 
 ![Version: 6.1](https://img.shields.io/badge/version-6.1-blue.svg)
 ![approx strength: 3600+](https://img.shields.io/badge/CCRL%20approx%20rating(blitz)-3640-gold.svg)
